@@ -1,0 +1,43 @@
+# IDE / VS Code
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Java / Maven
+target/
+java-backend/target/
+*.class
+*.jar
+*.war
+*.ear
+.metadata/
+.classpath
+.project
+.settings/
+bin/
+
+# Maven binary distribution
+maven/
+
+# Log files and tunnel temporary outputs
+*.log
+*_tunnel_latest.txt
+
+# Local Environment / Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
